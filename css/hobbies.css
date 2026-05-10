@@ -1,0 +1,83 @@
+/* ── Hobbies Page ── */
+.hobbies {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  padding: 60px 60px 80px;
+}
+
+.hobbies__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.hobbies__title {
+  font-family: var(--font-display);
+  font-size: clamp(60px, 8vw, 120px);
+  color: var(--color-accent);
+  letter-spacing: 9.6px;
+  line-height: 1;
+}
+
+
+.hobbies__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.hobby-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  background: var(--color-surface);
+  transition: border-color 0.25s, box-shadow 0.25s;
+  width: 100%;
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.hobby-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.35);
+}
+
+.hobby-card__img {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  margin-inline: auto;
+}
+
+.hobby-card__label {
+  padding: 16px 20px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--color-text);
+  letter-spacing: 2px;
+  text-align: center;
+  background: var(--color-surface);
+}
+
+@media (max-width: 900px) {
+  .hobbies__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .hobbies__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hobbies {
+    padding: 40px 24px 60px;
+  }
+}

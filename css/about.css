@@ -1,0 +1,77 @@
+/* ── About Page ── */
+.about {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  overflow: hidden;
+}
+
+.about__header {
+  position: relative;
+  z-index: 2;
+  padding: 55px 54px 0;
+}
+
+.about__title {
+  font-family: var(--font-display);
+  font-size: clamp(60px, 8vw, 120px);
+  color: var(--color-accent);
+  letter-spacing: 9.6px;
+  line-height: 1;
+  text-transform: lowercase;
+}
+
+.about__bio {
+  position: relative;
+  z-index: 2;
+  padding: 40px 54px 32px;
+  max-width: 1156px;
+}
+
+.about__bio p {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 45px);
+  color: var(--color-text);
+  text-align: justify;
+  letter-spacing: 3.6px;
+  line-height: 1.2;
+  max-width: 1105px;
+  text-transform: lowercase;
+}
+
+.about__lang-icons {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 0 54px 60px;
+}
+
+.about__lang-icons .lang-icon {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  background-color: transparent;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.about__lang-icons .lang-icon:hover {
+  transform: translateY(-6px);
+  filter: drop-shadow(0 6px 10px rgba(255, 0, 0, 0.5));
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .about__header,
+  .about__bio,
+  .about__lang-icons {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .about__lang-icons .lang-icon {
+    height: 56px;
+  }
+}
